@@ -1,0 +1,1 @@
+export const softSanitize = (s) => s.replace(/\s+/g, ' ').trim();
